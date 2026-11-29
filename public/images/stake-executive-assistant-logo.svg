@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Stake Executive Assistant logo</title>
+  <desc id="desc">A white calendar and check mark on a blue rounded square.</desc>
+  <defs>
+    <linearGradient id="background" x1="18" y1="12" x2="104" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2dd4bf"/>
+      <stop offset="0.52" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#08172d" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="120" height="120" rx="27" fill="url(#background)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)">
+    <rect x="27" y="31" width="66" height="60" rx="11" stroke-width="7"/>
+    <path d="M27 49h66M43 24v14M77 24v14" stroke-width="7"/>
+    <path d="m43 69 11 11 24-25" stroke-width="8"/>
+  </g>
+</svg>

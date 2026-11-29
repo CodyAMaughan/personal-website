@@ -1,0 +1,62 @@
+---
+export const prerender = true;
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout
+  title="Stake Executive Assistant | Cody Maughan"
+  description="A personal, local-first assistant for organizing volunteer administrative responsibilities."
+>
+  <main class="max-w-5xl mx-auto px-6 py-20 space-y-10" data-pagefind-body>
+    <section class="rounded-3xl border border-white/10 bg-surface/50 p-8 md:p-12 relative overflow-hidden">
+      <div class="absolute inset-0 opacity-20 bg-gradient-to-br from-teal-400 via-blue-600 to-violet-600"></div>
+      <div class="relative z-10 grid gap-8 md:grid-cols-[auto_1fr] md:items-center">
+        <img
+          src="/images/stake-executive-assistant-logo.svg"
+          alt="Stake Executive Assistant"
+          width="120"
+          height="120"
+          class="rounded-[27px] shadow-2xl"
+        />
+        <div class="space-y-5">
+          <p class="text-sm uppercase tracking-[0.25em] text-white/75 font-mono">Personal project</p>
+          <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">Stake Executive Assistant</h1>
+          <p class="text-lg text-white/90 max-w-3xl leading-relaxed">
+            A private, local-first tool I use to organize volunteer administrative responsibilities, prepare reminder drafts, track responses, and keep schedules consistent.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid gap-6 md:grid-cols-2">
+      <article class="rounded-2xl border border-white/10 bg-surface/40 p-7 space-y-3">
+        <h2 class="text-2xl font-semibold text-white">What it does</h2>
+        <p class="text-text-muted leading-relaxed">
+          The assistant brings together a normalized Google Sheets tracker, selected Google Drive schedules and backups, relevant Calendar events, and narrowly scoped Gmail searches. It helps prepare drafts and status summaries while preserving human review and judgment.
+        </p>
+      </article>
+      <article class="rounded-2xl border border-white/10 bg-surface/40 p-7 space-y-3">
+        <h2 class="text-2xl font-semibold text-white">How it is controlled</h2>
+        <p class="text-text-muted leading-relaxed">
+          The working application runs locally on my computer. Scheduled reviews do not send messages or change Calendar events. Cloud changes require explicit, reviewed actions, and outgoing messages require a separate final confirmation.
+        </p>
+      </article>
+    </section>
+
+    <section class="rounded-2xl border border-white/10 bg-surface/40 p-7 md:p-9 space-y-4">
+      <h2 class="text-2xl font-semibold text-white">Google data use</h2>
+      <p class="text-text-muted leading-relaxed">
+        Google access is used only to provide the tool’s requested features: reading and updating its configured tracker, working with selected schedules and backups, verifying relevant Calendar details, and finding relevant email responses. The public website does not expose the application or its private data.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="/stake-executive-assistant/privacy" class="inline-flex items-center px-5 py-3 rounded-lg border border-white/20 text-white hover:border-primary hover:bg-white/5 transition-colors font-semibold">Privacy policy</a>
+        <a href="/stake-executive-assistant/terms" class="inline-flex items-center px-5 py-3 rounded-lg border border-white/20 text-white hover:border-primary hover:bg-white/5 transition-colors font-semibold">Terms of service</a>
+        <a href="mailto:codyamaughan@gmail.com" class="inline-flex items-center px-5 py-3 rounded-lg text-primary hover:text-white transition-colors font-semibold">Contact Cody</a>
+      </div>
+    </section>
+
+    <p class="text-sm text-text-muted leading-relaxed">
+      Stake Executive Assistant is a personal project. It is not an official product of or endorsed by The Church of Jesus Christ of Latter-day Saints or Google.
+    </p>
+  </main>
+</Layout>
